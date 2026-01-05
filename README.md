@@ -58,4 +58,4 @@ To become a **high-level software engineer** building **secure, scalable product
 
 ## GitHub Stats
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=KLRober)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=KLRober)](https://git.io/streak-stats)
