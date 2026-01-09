@@ -1,40 +1,47 @@
-# 👋 Hi, I'm Roberto Karp
+<div>
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
+</div>
 
-**Computer Science student | Software Builder | Cloud & Security Enthusiast**
+###
 
-I'm a Computer Science student at the University of Buenos Aires (UBA) focused on building **real software products**, not just academic projects.  
-I work on **desktop apps, automation tools, and cloud-based systems**, always thinking about **scalability, performance, and security**.
+<h1 align="left">Hey 👋 What's up?</h1>
 
----
+###
 
-## 🧠 Interests
+<p align="left">My name is Roberto Karp</p>
 
-- Software architecture  
-- Desktop application development  
-- Cloud infrastructure (AWS)  
-- Cybersecurity & Web3 security  
-- SaaS and automation tools  
+###
 
-I approach programming with a **product mindset**: I think in terms of users, systems, and long-term growth.
+<h2 align="left">About me</h2>
 
----
+###
 
-## 🛠 Tech Stack
+<p align="left">Computer Science student | Software Builder | Cloud & Security Enthusiast<br><br>I'm a Computer Science student at the University of Buenos Aires (UBA) focused on building real software products, not just academic projects.<br>I work on desktop apps, automation tools, and cloud-based systems, always thinking about scalability, performance, and security.</p>
 
-- **Python**
-- Haskell
-- JavaScript
-- MLL fundamentals
-- Git & GitHub  
-- AWS (cloud fundamentals)  
-- Desktop application development  
+###
 
-Currently expanding into **cloud systems, security, and backend architecture**.
+<h2 align="left">I code with</h2>
 
----
+###
 
-📫 Feel free to explore my repositories or reach out if you'd like to collaborate.
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/haskell/haskell-original.svg" height="40" alt="haskell logo"  />
+</div>
 
-## GitHub Stats
+###
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=KLRober)](https://git.io/streak-stats)
+<img src="https://raw.githubusercontent.com/KLRober/KLRober/output/snake.svg" alt="Snake animation" />
+
+###
