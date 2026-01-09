@@ -7,14 +7,6 @@ I work on **desktop apps, automation tools, and cloud-based systems**, always th
 
 ---
 
-## 🚀 What I'm working on
-
-- **Astraly** — a Windows desktop app for file organization, automation, and workflow optimization  
-- Python-based tools for **automation and productivity**
-- Projects designed to become **real products**, not just demos
-
----
-
 ## 🧠 Interests
 
 - Software architecture  
@@ -38,19 +30,6 @@ I approach programming with a **product mindset**: I think in terms of users, sy
 - Desktop application development  
 
 Currently expanding into **cloud systems, security, and backend architecture**.
-
----
-
-## 🌎 Languages
-
-- Spanish (native)  
-- English (B2–C1)
-
----
-
-## 🎯 Goal
-
-To become a **high-level software engineer** building **secure, scalable products** and working with international teams.
 
 ---
 
