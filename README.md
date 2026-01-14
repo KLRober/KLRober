@@ -40,8 +40,3 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/haskell/haskell-original.svg" height="40" alt="haskell logo"  />
 </div>
 
-###
-
-<img src="https://raw.githubusercontent.com/KLRober/KLRober/output/snake.svg" alt="Snake animation" />
-
-###
