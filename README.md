@@ -16,7 +16,7 @@
 
 ###
 
-<p align="left">Computer Science student | Software Builder | Cloud & Security Enthusiast<br><br>I'm a Computer Science student at the University of Buenos Aires (UBA) focused on building real software products, not just academic projects.<br>I work on desktop apps, automation tools, and cloud-based systems, always thinking about scalability, performance, and security.</p>
+<p align="left">Computer Science student | Software Builder | Cloud & Security Enthusiast<br><br>I'm a Computer Science student at the University of Buenos Aires (UBA) focused on building real software products.</p>
 
 ###
 
